@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: #ffffff;
+  color: #1d1d1f;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer components {
+  .apple-input {
+    @apply w-full px-5 py-4 rounded-apple-sm bg-apple-light-gray text-apple-dark text-base outline-none transition-all duration-200 border border-transparent;
+  }
+  .apple-input:focus {
+    @apply bg-white border-apple-blue;
+    box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.15);
+  }
+  .apple-input::placeholder {
+    color: #86868b;
+  }
+  .apple-btn-primary {
+    @apply inline-flex items-center justify-center px-7 py-3 rounded-full bg-apple-blue text-white font-medium text-base transition-all duration-200 cursor-pointer;
+  }
+  .apple-btn-primary:hover {
+    @apply bg-apple-blue-hover;
+  }
+  .apple-btn-primary:disabled {
+    @apply bg-apple-border text-apple-gray cursor-not-allowed;
+  }
+  .apple-card {
+    @apply bg-apple-light-gray rounded-apple p-8;
+  }
+  .apple-tag {
+    @apply inline-block px-3 py-1 rounded-full text-sm font-medium bg-blue-50 text-apple-blue;
+  }
+}
